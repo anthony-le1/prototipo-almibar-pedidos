@@ -6,7 +6,7 @@ Pedidos y retiro sin fila para confiterías, panaderías y locales con temporada
 
 ![Portada de Almíbar](docs/portada.jpg)
 
-**Stack propuesto:** Python · FastAPI · PostgreSQL · n8n · Docker · HTMX
+**Stack:** Python · FastAPI · PostgreSQL · n8n · Docker · HTMX
 
 ## Contenido
 
