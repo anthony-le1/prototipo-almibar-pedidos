@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Almíbar — Pedidos sin fila</title>
+<meta name="description" content="Prototipo web de Almíbar, confitería ficticia. El cliente elige tamaño de funda y temporada mientras un frasco en 3D se llena de dulces, reserva una hora de retiro y recibe un número. El equipo arma los pedidos y una pantalla del local muestra los que están listos. Diseño minimalista en hueso, negro y vino, con asistente de WhatsApp de demostración.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="cb"><div class="w"><button class="mk" type="button" data-v="pedir" aria-label="Almíbar, ir al inicio">Almíbar</button><nav class="nv" aria-label="Principal"><button type="button" data-v="pedir">Pedir</button><button type="button" data-v="mio">Mi pedido</button><button type="button" data-v="armado">Armado</button><button type="button" data-v="pantalla">Pantalla</button></nav></div></header>
+<main>
+<section class="view" id="pedir"><div class="he"><div class="iz"><h1>Pide desde tu celular. Retira sin fila.</h1><p id="con"></p>
+<fieldset><legend>Temporada</legend><div class="op" id="te"></div></fieldset><fieldset><legend>Tamaño de la funda</legend><div class="ta" id="ta"></div></fieldset>
+<div class="pi"><div class="ct"><button type="button" id="me" aria-label="Quitar una funda">−</button><input id="ca" type="number" min="1" max="200" inputmode="numeric" aria-label="Cantidad de fundas"><button type="button" id="ma" aria-label="Agregar una funda">+</button></div><button class="btn" type="button" id="sig"></button></div></div>
+<div class="esc" id="esc" role="img" aria-label="Frasco de vidrio que se llena con los dulces de la funda elegida"></div></div></section>
+<section class="view pg" id="retiro"><div class="w" id="rv"></div></section>
+<section class="view pg" id="mio"><div class="w" id="mv"></div></section>
+<section class="view pg" id="armado"><div class="w"><h1>Por armar ahora</h1><div class="po" id="po"></div><div id="li"></div></div></section>
+<section class="view" id="pantalla"><div class="tv"><div class="w"><div><h1>Listos para retirar</h1><div class="gr" id="tl" aria-live="polite"></div></div><div class="d"><h1>Armando</h1><div class="gr ch" id="ta2"></div><div class="qr"><img src="img/qr.png" alt="Código QR para abrir esta página"><p>Escanea, elige tu funda y espera tu número.</p></div></div></div></div></section>
+</main>
+<footer class="pf"><div class="w"><p>Prototipo con marca, precios y pedidos ficticios. No se cobra ni se guarda nada en un servidor.</p></div></footer>
+<div class="vh" id="av" aria-live="polite"></div>
+<script src="js/agente-whatsapp.js"></script>
+<script src="js/app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/frasco.js"></script>
+</body>
+</html>
