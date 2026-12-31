@@ -355,6 +355,7 @@ docs/                     Esta documentación
 | S4 · Armado y pantalla | Lista del equipo y números del local | Dos toques seguidos avanzan un solo paso |
 | S5 · Avisos con n8n | Mensajes de confirmado y listo | Si n8n se cae, los avisos esperan y salen una sola vez |
 | S6 · Cierre | OWASP ZAP, accesibilidad, respaldo y manuales | Restaurar un respaldo funciona |
+| **Antes de producción** 🔒 | [Lista obligatoria de seguridad](docs/ANTES-DE-PRODUCCION.md) | Todas las casillas están marcadas, con fecha |
 
 **Este plan no ha empezado.** Se activa cuando Anthony apruebe las [decisiones](docs/DECISIONES.md). Hasta entonces solo se usan datos ficticios.
 
